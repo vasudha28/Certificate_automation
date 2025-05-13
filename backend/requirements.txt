@@ -1,4 +1,4 @@
-flask==2.0.1
+flask==2.2.5
 flask-cors==3.0.10
 pyproj==3.6.1
 ezdxf==1.1.0
